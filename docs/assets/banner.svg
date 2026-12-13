@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title desc">
+  <title id="title">OrderLedger — From the first order to the final payment</title>
+  <desc id="desc">A cream and sage banner showing the connected workflow: take orders, send invoices, track payments.</desc>
+  <rect width="1280" height="340" rx="24" fill="#f4f2e9"/>
+  <path d="M965 0h315v340H965z" fill="#e5ebdb"/>
+  <circle cx="1240" cy="40" r="150" fill="#d6e2c5"/>
+  <circle cx="1050" cy="340" r="170" fill="#dce5ce"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="64" y="63" fill="#526449" font-size="13" font-weight="700" letter-spacing="3">ORDERS. INVOICES. CLEAR ACCOUNTS.</text>
+    <text x="60" y="130" fill="#27372b" font-size="56" font-weight="700">A little more order.</text>
+    <text x="60" y="191" fill="#627752" font-size="56" font-weight="700">A little less busy.</text>
+    <text x="64" y="244" fill="#586055" font-size="20">From the first order to the final payment.</text>
+    <text x="64" y="291" fill="#526449" font-size="13" letter-spacing="1">REACT + TYPESCRIPT  /  EXPRESS + POSTGRESQL</text>
+    <g transform="translate(824 44)">
+      <rect width="390" height="72" rx="16" fill="#fffdf7" stroke="#d2dbc6"/>
+      <rect x="18" y="17" width="38" height="38" rx="12" fill="#e5edda"/>
+      <path d="M29 29h16v15H29zm4-4h8v7h-8" fill="none" stroke="#526b43" stroke-width="2" stroke-linejoin="round"/>
+      <text x="75" y="31" fill="#28372a" font-size="17" font-weight="700">Take the order</text>
+      <text x="75" y="52" fill="#6b7365" font-size="13">Manual entry, text or photo</text>
+      <path d="M195 79v15m-5-5 5 5 5-5" fill="none" stroke="#82946e" stroke-width="2"/>
+      <g transform="translate(0 92)">
+        <rect width="390" height="72" rx="16" fill="#fffdf7" stroke="#d2dbc6"/>
+        <rect x="18" y="17" width="38" height="38" rx="12" fill="#e1ebf0"/>
+        <path d="M30 25h14v23l-3-2-4 2-4-2-3 2zm4 6h6m-6 5h6m-6 5h4" fill="none" stroke="#4d6d7b" stroke-width="2" stroke-linejoin="round"/>
+        <text x="75" y="31" fill="#28372a" font-size="17" font-weight="700">Send the invoice</text>
+        <text x="75" y="52" fill="#6b7365" font-size="13">Saved prices and payment terms</text>
+      </g>
+      <path d="M195 171v15m-5-5 5 5 5-5" fill="none" stroke="#82946e" stroke-width="2"/>
+      <g transform="translate(0 184)">
+        <rect width="390" height="72" rx="16" fill="#fffdf7" stroke="#d2dbc6"/>
+        <rect x="18" y="17" width="38" height="38" rx="12" fill="#f1e1e6"/>
+        <circle cx="37" cy="36" r="11" fill="none" stroke="#956776" stroke-width="2"/>
+        <path d="m32 36 4 4 7-8" fill="none" stroke="#956776" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="75" y="31" fill="#28372a" font-size="17" font-weight="700">Track the payment</text>
+        <text x="75" y="52" fill="#6b7365" font-size="13">Collections, balances and statements</text>
+      </g>
+    </g>
+  </g>
+</svg>
